@@ -216,4 +216,36 @@ soma += valor
 soma = soma + valor
         
 
+---------------------Sistema de Degrade:----------------------
 
+inear-gradient muda a cor internar do objeto, possibilitando voce fazer um degrade.
+
+
+--------------------Animação de sombreamento:-------------------
+
+transition: Controla a velocidade e a suavidade da mudança de um estilo para outro.=
+    transition: propriedade duração velocidade;
+        - propriedade: o que será animado.
+        - duração: quanto tempo levará.
+        - velocidade: como a animação acontece.
+            Algumas opções de velocidade:
+        - ease: começa devagar, acelera e desacelera.
+        - linear: velocidade constante.
+        - ease-in: começa devagar.
+        - ease-out: termina devagar.
+        - ease-in-out: começa e termina devagar.
+
+box-shadow: Adiciona uma sombra ao redor de um elemento. 
+    box-shadow: deslocamento-x deslocamento-y desfoque cor;
+        Primeiro valor: deslocamento horizontal.
+        Segundo valor: deslocamento vertical.
+        Terceiro valor: intensidade do desfoque.
+        Quarto valor: cor da sombra.
+
+    Extra: inset faz a sombra ficar na parte interna do elemento.
+        box-shadow: inset 0 0 20px black;
+
+        Resumo:
+            :hover identifica quando o mouse está sobre o card.
+            box-shadow adiciona o sombreamento.
+            transition faz o sombreamento aparecer suavemente.
