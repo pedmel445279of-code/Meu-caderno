@@ -11,7 +11,6 @@
     echo 'Comando echo';
     <br>
     print 'Comando print';
-
 ?>
 </body>
 </html>
