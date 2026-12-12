@@ -13,7 +13,7 @@
         //in_array() -> true ou false para a existencia do que está.
         //array_seatch() -> Retorna o indice do valor pesquisado dentro do array
 
-    $lista_frutas = array('Banana','Uva','Maça','Melão',);
+    $lista_frutas = array('Banana','Uva','Maça','Melão');
     
     echo '<pre>';
     print_r($lista_frutas);

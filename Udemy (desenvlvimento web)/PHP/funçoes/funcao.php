@@ -13,7 +13,7 @@
     //Encapsular um bloco de codigo com um objetivo definido
 
     /void (sem retorno)
-    function  exibirBoasVindas/*Nome da função começar com um verbo no infinitivo e um adjetivo sempre começando com a letra maiuscula.*/() {
+    function exibirBoasVindas/*Nome da função começar com um verbo no infinitivo e um adjetivo sempre começando com a letra maiuscula.*/() {
         echo"Bem-Vindo ao curso PHP"; 
     };
     
